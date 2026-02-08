@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link rel="icon" type="image"
+        href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW5VIW2k8FMaT0eyUJcAUgeP9bc5QZui_gGg&s">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- Navbar Section -->
+    <nav class="bg-white shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <img class="h-10 w-10 rounded-full m-2 cursor-pointer"
+                    src="https://images.unsplash.com/photo-1615915468538-0fbd857888ca?w=500&auto=format&fit=crop&q=60"
+                    alt="Logo image">
+                <h1 class="font-bold text-xl text-gray-700">Leadpages</h1>
+            </div>
+            <ul class="flex justify-center items-center gap-6">
+                <li class="text-gray-700 hover:text-blue-500 cursor-pointer transition-colors">Platform</li>
+                <li class="text-gray-700 hover:text-blue-500 cursor-pointer transition-colors">Solutions</li>
+                <li class="text-gray-700 hover:text-blue-500 cursor-pointer transition-colors">Template</li>
+                <li class="text-gray-700 hover:text-blue-500 cursor-pointer transition-colors">Resources</li>
+                <li class="text-gray-700 hover:text-blue-500 cursor-pointer transition-colors">Pricing</li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen bg-gradient-to-r from-blue-500 to-indigo-600 flex flex-col justify-center items-center text-white px-4">
+        <h2 class="text-4xl md:text-6xl font-bold text-center leading-tight">
+            Welcome to Leadpages
+        </h2>
+        <p class="mt-4 text-lg md:text-xl max-w-2xl text-center">
+            We deliver amazing digital Solutions
+        </p>
+        <button class="mt-6 bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition cursor-pointer">
+            Explore Services
+        </button>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-20 px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold">Our Services</h2>
+            <p class="text-gray-600 mt-2">What we Offer we help to grow</p>
+        </div>
+
+        <div class="max-w-6xl mx-auto grid gap-8 md:grid-cols-3">
+            
+            <!-- Card -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition duration-300 cursor-pointer">
+                <img class="w-full h-48 object-cover" src="https://images.unsplash.com/photo-1626785774573-4b799315345d" alt="">
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-semibold mb-2">Graphic Designer</h3>
+                    <p class="text-gray-600">We build a design for your website</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition duration-300 cursor-pointer">
+                <img class="w-full h-48 object-cover" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="">
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-semibold mb-2">Frontend Development</h3>
+                    <p class="text-gray-600">We build an interface for your website</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition duration-300 cursor-pointer">
+                <img class="w-full h-48 object-cover" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" alt="">
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-semibold mb-2">Backend Development</h3>
+                    <p class="text-gray-600">We build a backend for your website</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 px-4 bg-white">
+        <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+            <div>
+                <h3 class="text-3xl font-bold mb-4">About Us</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    Short description about the company, vision, and mission. More detailed information if needed.
+                </p>
+            </div>
+            <img class="shadow-md rounded-lg w-full" src="https://thumbs.dreamstime.com/b/coding-code-program-compute-coder-develop-developer-development-programming-work-write-software-hacker-man-concept-stock-image-85200567.jpg" alt="">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white mt-12">
+        <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 px-4 py-12">
+            <div>
+                <h3 class="font-bold text-xl mb-4">Quick Links</h3>
+                <ul class="space-y-2 text-gray-400">
+                    <li><a href="#" class="hover:text-white">Home</a></li>
+                    <li><a href="#" class="hover:text-white">Services</a></li>
+                    <li><a href="#" class="hover:text-white">About</a></li>
+                </ul>
+            </div>
+            <!-- Repeat for other columns -->
+        </div>
+        <div class="border-t border-gray-700 text-center py-6 text-sm text-gray-400">
+            All rights reserved © Waleed Kayani
+        </div>
+    </footer>
+
+</body>
+</html>
